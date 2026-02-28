@@ -1,0 +1,26 @@
+Preguntas 
+
+1.	¿Qué es Git?
+Git es un sistema de control de versiones que permite guardar, organizar y controlar los cambios que se realizan en un proyecto. Sirve para llevar un historial de todas las modificaciones, regresar a versiones anteriores si ocurre algún error y trabajar de forma ordenada, ya sea individualmente o en equipo. Es una herramienta muy utilizada en programación porque facilita el control del código y mejora la organización del trabajo.
+
+2.	¿Cuáles son los comandos más importantes y para qué sirven?
+git init: Inicializa un repositorio nuevo en una carpeta.
+git status: Muestra el estado de los archivos y los cambios realizados.
+git add: Agrega archivos al área de preparación para guardarlos.
+git commit: Guarda los cambios realizados con un mensaje descriptivo.
+git log: Muestra el historial de cambios del proyecto.
+git clone: Descarga un repositorio desde GitHub a la computadora.
+git pull: Actualiza el repositorio local con los cambios del remoto.
+git push: Sube los cambios locales al repositorio en GitHub.
+
+3.	¿Cuál es la diferencia entre Git y GitHub?
+Git es el programa que se usa para controlar las versiones del proyecto en la computadora. GitHub, en cambio, es una plataforma en línea que permite guardar esos proyectos en la nube, compartirlos y colaborar con otras personas. En resumen, Git es la herramienta y GitHub es el servicio que permite alojar y gestionar los proyectos en internet.
+
+4.	Enumere los comandos para subir cambios a un repositorio:
+git status – Verifica los cambios realizados.
+git add . – Agrega todos los cambios al área de preparación.
+git commit -m "mensaje" – Guarda los cambios con un mensaje.
+git push – Sube los cambios al repositorio en GitHub.
+
+5.	¿Qué es una Branch?
+Una Branch es una rama dentro de un proyecto que permite trabajar en cambios, mejoras o nuevas funciones sin afectar la versión principal. Esto facilita probar ideas, corregir errores y desarrollar nuevas partes del proyecto de forma segura. Cuando los cambios están listos, se pueden unir a la rama principal.
